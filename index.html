@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyNest - E-Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>StudyNest</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link active" id="homeLink">
+                    <i class="fas fa-home"></i> Home
+                </a>
+                <a href="#" class="nav-link">
+                    <i class="fas fa-book"></i> My Courses
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <div id="homePage" class="page active">
+            <div class="container">
+                <div class="hero">
+                    <h1 class="hero-title">Expand Your Knowledge</h1>
+                    <p class="hero-subtitle">Choose from our wide selection of courses and start learning today</p>
+                </div>
+
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Courses will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Course Detail Page -->
+        <div id="courseDetailPage" class="page">
+            <div class="container">
+                <button class="back-btn" id="backBtn">
+                    <i class="fas fa-arrow-left"></i> Back to Courses
+                </button>
+
+                <div class="course-detail">
+                    <div class="course-header">
+                        <div class="course-icon-large" id="courseIcon"></div>
+                        <div class="course-header-info">
+                            <h1 id="courseTitle"></h1>
+                            <p id="courseInstructor"></p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> <span id="courseDuration"></span></span>
+                                <span><i class="fas fa-book-open"></i> <span id="courseLessonsCount"></span> Lessons</span>
+                                <span><i class="fas fa-signal"></i> <span id="courseLevel"></span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="progress-section">
+                        <div class="progress-header">
+                            <h3>Your Progress</h3>
+                            <span class="progress-text" id="progressText">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                    </div>
+
+                    <div class="course-description">
+                        <h2>About This Course</h2>
+                        <p id="courseDescription"></p>
+                    </div>
+
+                    <div class="lessons-section">
+                        <h2>Course Curriculum</h2>
+                        <div class="lessons-list" id="lessonsList">
+                            <!-- Lessons will be dynamically inserted here -->
+                        </div>
+                    </div>
+
+                    <div class="completion-section">
+                        <button class="complete-btn" id="completeCourseBtn">
+                            <i class="fas fa-check-circle"></i> Mark Course as Completed
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="success-icon">
+                <i class="fas fa-trophy"></i>
+            </div>
+            <h2>Congratulations!</h2>
+            <p>You've completed the course successfully!</p>
+            <button class="modal-btn" id="closeModalBtn">Continue Learning</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
